@@ -17,5 +17,10 @@ h3 { font-size:16px; margin:20px 0 4px; }
 .updated { color:var(--slate); margin:0 0 24px; font-size:15px; }
 a { color:var(--blue); }
 .box { background:var(--mist); border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin:18px 0; }
+.button { display:inline-block; background:var(--blue); color:#fff; font-weight:700; text-decoration:none; padding:14px 24px; border-radius:8px; margin-top:12px; }
+.button:hover, .button:focus { background:var(--navy); }
+.note { color:var(--slate); font-size:15px; margin-top:0; }
+.box p { margin:0 0 10px; }
+.box p:last-child { margin-bottom:0; }
 footer { border-top:1px solid var(--border); color:var(--slate); font-size:14px; }
 footer .wrap { padding:18px 20px 32px; }
